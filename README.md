@@ -156,9 +156,9 @@ I've contributed merged fixes to upstream projects such as Docling, the OpenAI A
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ccmap.fim.ai/u/taotao.svg?theme=claude&anim=ember&weeks=53" />
-    <source media="(prefers-color-scheme: light)" srcset="https://ccmap.fim.ai/u/taotao.svg?theme=claude-light&anim=ember&weeks=53" />
-    <img src="https://ccmap.fim.ai/u/taotao.svg?theme=claude&anim=ember&weeks=53" alt="coding heatmap" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ccmap.fim.ai/u/taotao.svg?theme=thermal&style=city&anim=ember&weeks=53" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ccmap.fim.ai/u/taotao.svg?theme=thermal-light&style=city&anim=ember&weeks=53" />
+    <img src="https://ccmap.fim.ai/u/taotao.svg?theme=thermal&style=city&anim=ember&weeks=53" alt="coding heatmap" />
   </picture>
 </div>
 
