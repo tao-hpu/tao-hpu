@@ -10,8 +10,8 @@
 <a href="https://www.linkedin.com/in/tao-hpu">
   <img src="https://img.shields.io/badge/LinkedIn-tao--hpu-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://tao-hpu.github.io">
-  <img src="https://img.shields.io/badge/Portfolio-tao--hpu.github.io-blue?style=flat-square&logo=google-chrome&logoColor=white" />
+<a href="https://tao.fim.ai">
+  <img src="https://img.shields.io/badge/Portfolio-tao.fim.ai-blue?style=flat-square&logo=google-chrome&logoColor=white" />
 </a>
 <a href="https://arxiv.org/a/0009-0006-2933-0320">
   <img src="https://img.shields.io/badge/arXiv-Tao%20An-b31b1b?style=flat-square&logo=arxiv&logoColor=white" />
@@ -85,7 +85,7 @@ me.say_hi()
 
 **Upstream (external)**
 
-I've contributed merged fixes to upstream projects such as Docling, the OpenAI Agents SDK, and acme.sh — [full list](https://tao-hpu.github.io/opensource#upstream-contributions).
+I've contributed merged fixes to upstream projects such as Docling, the OpenAI Agents SDK, and acme.sh — [full list](https://tao.fim.ai/opensource#upstream-contributions).
 
 - **[openai/openai-agents-python](https://github.com/openai/openai-agents-python)** ![stars](https://img.shields.io/github/stars/openai/openai-agents-python?style=flat-square&label=&color=343b42) — two bugs in how a paused run is restored from serialized state:
   - [#5142](https://github.com/openai/openai-agents-python/pull/5142) (merged, [`ad93f54`](https://github.com/openai/openai-agents-python/commit/ad93f5420edfecb30c6d2bc3a1a22047918cba1a)): a nested agent-as-tool run serializes its agent references relative to the tool's own agent, but resumption resolved them against the parent, so with two same-named agents a pending approval silently never applied. Root cause, 7-line fix, 218 lines of regression tests.
@@ -168,9 +168,9 @@ I've contributed merged fixes to upstream projects such as Docling, the OpenAI A
 
 **📖 Selected Research**
 
-For my latest papers and research, visit my website 👉 **[tao-hpu.github.io](https://tao-hpu.github.io/)**
+For my latest papers and research, visit my website 👉 **[tao.fim.ai](https://tao.fim.ai/)**
 
-[![Website](https://img.shields.io/badge/Research%20%26%20Publications-tao--hpu.github.io-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tao-hpu.github.io/)
+[![Website](https://img.shields.io/badge/Research%20%26%20Publications-tao.fim.ai-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tao.fim.ai/)
 
 </div>
 
